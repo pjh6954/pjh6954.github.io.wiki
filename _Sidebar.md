@@ -1,7 +1,6 @@
 # [Home](.)
 # Github Blog 관리
-* [관리를 위한 기초자료](./관리를-위한-기초자료)
-  
+* [관리를 위한 기초자료](./%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B8%B0%EC%B4%88%EC%9E%90%EB%A3%8C)
 
 # [Github Blog 정리 예정 내용](./Github-Blog-%EC%A0%95%EB%A6%AC-%EC%98%88%EC%A0%95-%EB%82%B4%EC%9A%A9)
 
