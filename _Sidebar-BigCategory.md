@@ -1,1 +1,1 @@
-Sidebar test 01
+[Sidebar test 01]()
