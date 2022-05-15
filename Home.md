@@ -12,6 +12,8 @@
 
 * Blog 참고 자료들
 
+[Logo Page](https://www.canva.com/)
+
 [Postype Blog](https://dan-dev-warehouse.postype.com/)
 
 [Tistory Blog](https://dragoner.tistory.com/)
